@@ -1,0 +1,27 @@
+[
+ {
+  "ep": "ep30",
+  "file": "ep30.mp4",
+  "thumb": "ep30-thumbnail.png",
+  "title": "How a CNC Machine Works: 7 Steps From Drawing to Finished Part",
+  "description": "A block of metal goes in, a perfect part comes out, and nobody touches the handles. Here's how a CNC machine really works, in 7 steps from drawing to finished part.\n\nIs video mein:\n✅ What CNC means, and how NC became CNC (MIT, 1952)\n✅ CAD drawing, CAM toolpaths and speeds and feeds\n✅ How to read G-code and M-codes (G01, G02, M03, M06, M08)\n✅ Setup, work zero and tool offsets\n✅ Servo motors, ball screws, axes and the closed loop\n✅ Kinds of CNC and where CNC is used in Pakistan\n\n0:00 Why CNC matters\n0:51 A short history\n2:04 The 7 steps\n2:25 Step 1: Draw it (CAD)\n2:55 Step 2: Plan the cuts (CAM)\n4:17 Step 3: G-code\n5:02 Step 4: Set up the job\n5:57 Step 5: Set the zero\n6:59 Step 6: Cut the part\n8:29 Step 7: Measure it\n9:11 Kinds of CNC\n9:49 CNC in Pakistan\n\nWatch next: How a Lathe Works\nMore machine videos: https://www.youtube.com/playlist?list=PLBju0qt2CZks\n\nSources\n- Wikipedia, \"History of numerical control\" and \"John T. Parsons\" (Parsons, US Air Force, MIT Servomechanisms Laboratory, 1952 demonstration), accessed Dec 2026\n- IEEE Computer Society, \"John T. Parsons\" computer pioneer profile\n- Wikipedia, \"G-code\" (RS-274, ISO 6983, common G and M codes), accessed Dec 2026\nEducation only.\nVoiceover: AI text-to-speech. Footage via Pexels (free licence): Mikhail Nilov, Daily  views, frank Diego, Arnold Hazisllari, Žygintas Urbonas, cottonbro studio, Allan González, Daniel Smyth, AnkhMark, Cemrecan Yurtman, Distill, Kerim Gökali, Dominik Zítka, Memory Portraits, Nadim Hossen, Tima Miroshnichenko, Prakash Chavda, Erik Mclean, Syed Shahzaib, K, benedicto 13.\n\nSearch terms: CNC machine kaise kaam karti hai, CNC machine in Urdu, CNC programming in Urdu, G code kya hai, CNC machine price in Pakistan, CNC course Pakistan, factory kaise lagaye\n\nWhat machine should we explain next? Tell us in the comments.\n\nMERI Industry: how factories work and what they cost in Pakistan.\n#CNC #MachinesExplained #Manufacturing #Pakistan #GCode",
+  "tags": [
+   "how cnc machine works",
+   "cnc machine",
+   "cnc machining",
+   "g code",
+   "cnc programming",
+   "cnc milling",
+   "cam software",
+   "machines explained",
+   "cnc machine kaise kaam karti hai",
+   "cnc machine in urdu",
+   "cnc machine price in Pakistan",
+   "MERI Industry"
+  ],
+  "playlists": [
+   "PLBju0qt2CZks"
+  ],
+  "watch_next": "https://youtu.be/IOOS6HVf-co"
+ }
+]

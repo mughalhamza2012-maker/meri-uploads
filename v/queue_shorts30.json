@@ -1,0 +1,47 @@
+[
+ {
+  "ep": "ep30-short1",
+  "file": "ep30-short1.mp4",
+  "thumb": null,
+  "title": "What G-Code Really Says #shorts",
+  "description": "Full video: \"How a CNC Machine Works: 7 Steps From Drawing to Finished Part\" on MERI Industry.\nG01 cuts a line, G02 an arc, M03 starts the spindle. Source: Wikipedia, G-code.\nVoiceover is AI generated. Footage via Pexels (free licence): Nadim Hossen, Tima Miroshnichenko, frank Diego.\n#shorts #CNC #MachinesExplained",
+  "tags": [
+   "cnc machine",
+   "how cnc machine works",
+   "g code",
+   "cnc machining",
+   "machines explained",
+   "shorts"
+  ]
+ },
+ {
+  "ep": "ep30-short2",
+  "file": "ep30-short2.mp4",
+  "thumb": null,
+  "title": "Why CNC Machines Change Their Own Tools #shorts",
+  "description": "Full video: \"How a CNC Machine Works: 7 Steps From Drawing to Finished Part\" on MERI Industry.\nAn automatic tool changer swaps cutters on an M06 command.\nVoiceover is AI generated. Footage via Pexels (free licence): AnkhMark, Dominik Zítka, Tima Miroshnichenko.\n#shorts #CNC #MachinesExplained",
+  "tags": [
+   "cnc machine",
+   "how cnc machine works",
+   "g code",
+   "cnc machining",
+   "machines explained",
+   "shorts"
+  ]
+ },
+ {
+  "ep": "ep30-short3",
+  "file": "ep30-short3.mp4",
+  "thumb": null,
+  "title": "CNC vs Manual Machining #shorts",
+  "description": "Full video: \"How a CNC Machine Works: 7 Steps From Drawing to Finished Part\" on MERI Industry.\nManual machining vs CNC: the skill moves into the program.\nVoiceover is AI generated. Footage via Pexels (free licence): Daniel Smyth, Prakash Chavda, Tima Miroshnichenko, benedicto 13.\n#shorts #CNC #MachinesExplained",
+  "tags": [
+   "cnc machine",
+   "how cnc machine works",
+   "g code",
+   "cnc machining",
+   "machines explained",
+   "shorts"
+  ]
+ }
+]
